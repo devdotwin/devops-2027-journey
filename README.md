@@ -22,7 +22,3 @@ devops-2027-journey/
 ├── q3-sre-observability/       # Prometheus/Grafana + Cloud Monitoring + SLOs & Postmortem
 └── q4-aiops-gemini/            # Gemini API Incident Triage & Runbook Assistant
 ```
-
-## Credentials & Profiles
-- **LinkedIn:** [Godwin Mat-ao](https://ph.linkedin.com/in/godwin-mat-ao-1b421925b)
-- **Certifications:** AWS Certified Cloud Practitioner (CLF-C02) · *In Progress: GCP Associate Cloud Engineer*
